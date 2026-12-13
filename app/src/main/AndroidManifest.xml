@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.pdfprime.app">
+
+    <application
+        android:allowBackup="true"
+        android:label="PDFPrime"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.PDFPrime"
+        tools:replace="android:theme">
+
+        <!-- MAIN -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+
+
+
+
+
+        <!-- OTHER FEATURES -->
+        <activity android:name=".MergeActivity" android:exported="false" />
+        <activity android:name=".SplitActivity" android:exported="false" />
+        <activity android:name=".CompressActivity" android:exported="false" />
+        <activity android:name=".ImageToPdfActivity" android:exported="false" />
+        <activity  android:name=".EditPdfActivity"   android:exported="false" />
+    </application>
+
+</manifest>

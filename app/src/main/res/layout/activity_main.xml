@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@color/grayLight"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- App Title -->
+    <TextView
+        android:text="PDFPrime"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="@color/blueDark"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:text="Fast &amp; Simple PDF Tools"
+        android:textColor="@color/bluePrimary"
+        android:layout_marginTop="4dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- Merge Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnMergePDF"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Merge PDFs"
+        android:textSize="16sp"
+        android:icon="@android:drawable/ic_menu_upload"
+        app:iconPadding="12dp"
+        android:layout_marginTop="40dp"
+        app:cornerRadius="18dp"
+        android:backgroundTint="@color/bluePrimary"
+        android:textColor="@color/white"/>
+
+    <!-- Split Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSplitPDF"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Split PDF"
+        android:textSize="16sp"
+        android:layout_marginTop="16dp"
+        app:cornerRadius="18dp"
+        android:backgroundTint="@color/bluePrimary"
+        android:textColor="@color/white"/>
+
+    <!-- Compress Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnCompressPDF"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Compress PDF"
+        android:textSize="16sp"
+        android:layout_marginTop="16dp"
+        app:cornerRadius="18dp"
+        android:backgroundTint="@color/bluePrimary"
+        android:textColor="@color/white"/>
+
+    <!-- Image to PDF Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnImageToPdf"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Image to PDF"
+        android:textSize="16sp"
+        android:layout_marginTop="16dp"
+        app:cornerRadius="18dp"
+        android:backgroundTint="@color/bluePrimary"
+        android:textColor="@color/white"/>
+
+    <!-- Edit PDF Button -->
+    <Button
+        android:id="@+id/btnEditPDF"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Edit PDF"
+        android:textSize="16sp"
+        app:cornerRadius="18dp"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="@color/bluePrimary"
+        android:textColor="@color/white"/>
+
+
+    <!-- Spacer to push developer credit to bottom -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+    <!-- Developer Credit -->
+    <TextView
+        android:id="@+id/developer_credit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Developed by Vishal Nachare"
+        android:textSize="14sp"
+        android:textColor="@color/blueDark"
+        android:layout_gravity="center"
+        android:layout_marginBottom="8dp"/>
+</LinearLayout>

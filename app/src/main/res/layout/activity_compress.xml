@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@color/grayLight"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:text="Optimize PDF"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/blueDark"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:text="Note: Optimization converts each page to an image. Text will no longer be selectable/searchable. Keep your original PDF."
+        android:textSize="13sp"
+        android:layout_marginTop="8dp"
+        android:textColor="@color/bluePrimary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/btnSelectCompressPdf"
+        android:text="Select PDF"
+        android:layout_marginTop="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:id="@+id/txtOriginalSize"
+        android:text="Original Size: --"
+        android:layout_marginTop="10dp"
+        android:textColor="@color/bluePrimary"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:text="Image quality / compression strength"
+        android:layout_marginTop="20dp"
+        android:textColor="@color/bluePrimary"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <SeekBar
+        android:id="@+id/sizeSeekBar"
+        android:max="65"
+        android:progress="40"
+        android:textColor="@color/bluePrimary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:id="@+id/txtTargetSize"
+        android:text="JPEG quality: 75%"
+        android:layout_marginTop="5dp"
+        android:textColor="@color/bluePrimary"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:id="@+id/txtCompressionLevel"
+        android:text="Compression: Balanced"
+        android:textColor="@color/bluePrimary"
+        android:layout_marginTop="10dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/btnCompressNow"
+        android:text="Optimize Now"
+        android:layout_marginTop="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:id="@+id/txtCompressStatus"
+        android:text="No file selected"
+        android:layout_marginTop="20dp"
+        android:textColor="@color/bluePrimary"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+</LinearLayout>
